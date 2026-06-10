@@ -4,11 +4,11 @@ import { Code2, Server, Database as DatabaseIcon, LayoutTemplate, BrainCircuit }
 import SkillCard from '../components/ui/SkillCard';
 
 const categories = [
-  { title: 'Languages',       icon: Code2,         skills: ['Python', 'C++', 'JavaScript'] },
-  { title: 'Frontend',        icon: LayoutTemplate, skills: ['HTML5', 'CSS3', 'React.JS'] },
-  { title: 'Backend',         icon: Server,         skills: ['Node.JS', 'REST APIs'] },
-  { title: 'Databases & Tools', icon: DatabaseIcon,  skills: ['MySQL', 'MongoDB', 'Git', 'Linux', 'Windows'] },
-  { title: 'Developer Skills', icon: BrainCircuit,   skills: ['Data Structures', 'Algorithms', 'Problem-Solving', 'Full-Stack Development'] },
+  { title: 'Languages',       icon: Code2,         skills: ['JavaScript', 'Python', 'C++'] },
+  { title: 'Frameworks',        icon: LayoutTemplate, skills: ['HTML5', 'CSS3', 'React.JS', 'Node.JS'] },
+  { title: 'Backend & APIs',         icon: Server,         skills: ['Node.JS', 'Express.js', 'REST APIs'] },
+  { title: 'Tools & Platforms', icon: DatabaseIcon,  skills: ['MongoDB', 'MySQL', 'GitHub', 'Git', 'Postman'] },
+  { title: 'Core Concepts', icon: BrainCircuit,   skills: ['Authentication', 'Authorization', 'CRUD Operations', 'API Integration', 'Responsive Design'] },
 ];
 
 const Skills = () => {

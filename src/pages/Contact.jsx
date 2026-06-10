@@ -61,7 +61,7 @@ const Contact = () => {
       setFormData({ user_name: '', user_email: '', message: '' });
     } catch (err) {
       console.error('EmailJS error:', err);
-      showToast('error', 'Failed to send. Please email directly at haranshchauhari@gmail.com');
+      showToast('error', 'Failed to send. Please email directly at abhinavwalia00011@gmail.com');
     } finally {
       setSending(false);
     }
@@ -81,7 +81,7 @@ const Contact = () => {
         </h2>
         <div className="w-24 h-1.5 bg-gradient-to-r from-brand-500 to-accent-500 mx-auto rounded-full shadow-[0_0_15px_rgba(0,240,255,0.5)] mb-8" />
         <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed">
-          Currently open for internship opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+          Open for opportunities and collaborations. Feel free to reach out through any channel below!
         </p>
       </motion.div>
 
@@ -101,23 +101,23 @@ const Contact = () => {
             <h3 className="text-3xl font-display font-bold text-white mb-10 relative z-10">Contact Info</h3>
 
             <div className="space-y-8 relative z-10">
-              <a href="mailto:haranshchauhari@gmail.com" className="flex items-center space-x-5 group/link">
+              <a href="mailto:abhinavwalia00011@gmail.com" className="flex items-center space-x-5 group/link">
                 <div className="p-4 rounded-2xl bg-white/5 group-hover/link:bg-brand-500/20 group-hover/link:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all duration-300">
                   <Mail size={24} className="text-brand-400" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-1">Email</span>
-                  <span className="font-medium text-gray-300 group-hover/link:text-white transition-colors break-all">haranshchauhari@gmail.com</span>
+                  <span className="font-medium text-gray-300 group-hover/link:text-white transition-colors break-all">abhinavwalia00011@gmail.com</span>
                 </div>
               </a>
 
-              <a href="tel:+916397944776" className="flex items-center space-x-5 group/link">
+              <a href="tel:+919350922884" className="flex items-center space-x-5 group/link">
                 <div className="p-4 rounded-2xl bg-white/5 group-hover/link:bg-accent-500/20 group-hover/link:shadow-[0_0_15px_rgba(192,38,211,0.3)] transition-all duration-300">
                   <Phone size={24} className="text-accent-400" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-1">Phone</span>
-                  <span className="font-medium text-gray-300 group-hover/link:text-white transition-colors">+91-6397944776</span>
+                  <span className="font-medium text-gray-300 group-hover/link:text-white transition-colors">+91-9350922884</span>
                 </div>
               </a>
 
@@ -135,11 +135,11 @@ const Contact = () => {
             <div className="mt-12 pt-10 border-t border-white/5 relative z-10">
               <h4 className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-6">Social Profiles</h4>
               <div className="flex space-x-4">
-                <a href="https://github.com/haransh8" target="_blank" rel="noopener noreferrer"
+                <a href="https://github.com/AbhiSingh109" target="_blank" rel="noopener noreferrer"
                   className="p-3 bg-white/5 text-gray-300 rounded-xl hover:bg-white hover:text-black hover:shadow-[0_0_20px_rgba(255,255,255,0.4)] hover:-translate-y-1 transition-all duration-300 border border-white/5">
                   <Github size={24} />
                 </a>
-                <a href="https://www.linkedin.com/in/haransh-singh-" target="_blank" rel="noopener noreferrer"
+                <a href="https://www.linkedin.com/in/abhinav-rekhi" target="_blank" rel="noopener noreferrer"
                   className="p-3 bg-white/5 text-gray-300 rounded-xl hover:bg-[#0A66C2] hover:text-white hover:shadow-[0_0_20px_rgba(10,102,194,0.5)] hover:-translate-y-1 transition-all duration-300 border border-white/5">
                   <Linkedin size={24} />
                 </a>
@@ -197,7 +197,7 @@ const Contact = () => {
                   required
                   rows="5"
                   className="w-full px-6 py-4 rounded-xl bg-black/40 border border-white/10 focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 text-white transition-all hover:bg-white/5 outline-none backdrop-blur-sm shadow-inner resize-none"
-                  placeholder="Hello Haransh, I'd like to discuss..."
+                  placeholder="Hello Abhinav, I'd like to discuss..."
                 />
               </div>
 

@@ -69,7 +69,7 @@ const Home = () => {
           className="text-5xl sm:text-6xl md:text-8xl font-black text-white tracking-tighter mb-6 leading-[1.05] font-display"
         >
           Hi, I'm <br className="hidden md:block" />
-          <span className="text-gradient drop-shadow-[0_0_30px_rgba(0,240,255,0.4)]">Haransh</span>
+          <span className="text-gradient drop-shadow-[0_0_30px_rgba(0,240,255,0.4)]">Abhinav</span>
         </motion.h1>
 
         {/* Typing animation */}
@@ -137,8 +137,8 @@ const Home = () => {
             Contact Me
           </button>
           <a
-            href="/Haransh_CV.pdf"
-            download="Haransh_CV.pdf"
+            href="/Abhinav_CV.pdf"
+            download="Abhinav_CV.pdf"
             className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-2xl text-white bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent-500 transition-all overflow-hidden"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-accent-500/20 to-transparent -translate-x-[200%] group-hover:translate-x-[200%] transition-transform duration-1000" />
